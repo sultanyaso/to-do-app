@@ -1,0 +1,22 @@
+Project OMG - To-Do App
+=======================
+
+Overview:
+---------
+This is a simple To-Do list application built using HTML, CSS, and JavaScript.
+It allows users to:
+ - Add new tasks
+ - Mark tasks as complete
+ - Delete tasks
+
+Project Setup:
+--------------
+1. Open index.html in any web browser.
+2. No backend or database is required.
+3. All tasks are managed on the client-side.
+
+Team Notes:
+-----------
+- Initial version ready for testing.
+- Next feature idea: add "Save tasks to LocalStorage".
+- Documentation last updated: October 2025
